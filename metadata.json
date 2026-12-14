@@ -1,0 +1,6 @@
+{
+  "name": "NANTEZFILES",
+  "description": "Professional purple-themed file manager with instant delete (no auto-rescan), Safe Folder vault, and universal on-device file converter including PDF to DOCX and DOCX to PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

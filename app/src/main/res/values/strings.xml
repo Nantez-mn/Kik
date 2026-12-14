@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">NANTEZFILES</string>
+    <string name="search_hint">Search files or \'invoice\'</string>
+    <string name="recent_title">Recent</string>
+    <string name="see_all">See all</string>
+    <string name="categories_title">Categories</string>
+    <string name="collections_title">Collections</string>
+    <string name="all_storage_title">All storage</string>
+    <string name="downloads">Downloads</string>
+    <string name="images">Images</string>
+    <string name="videos">Videos</string>
+    <string name="audio">Audio</string>
+    <string name="documents">Documents</string>
+    <string name="archives_converted">Converted &amp; ZIPs</string>
+    <string name="starred">Starred</string>
+    <string name="safe_folder">Safe folder</string>
+    <string name="internal_storage">Internal storage</string>
+    <string name="converted_storage">Converted files</string>
+    <string name="convert_files">Convert</string>
+    <string name="rescan_storage">Rescan storage</string>
+    <string name="no_auto_rescan_badge">Live watcher · No full rescan on delete</string>
+</resources>
